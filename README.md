@@ -1,2 +1,2 @@
 # Mayotte-Hydro_Socio-Data
-Fetching and detail of Mayotte hydro series. 
+Fetching, linke, retreatment and detail of Mayotte hydro series. 

@@ -1,4 +1,6 @@
 *.csv
+*.xls
+*.xlsx
 *.shp
 *.dbf
 *.prj
@@ -11,3 +13,9 @@
 *.sbn
 *.sbx
 *.qml
+*.tif
+*.tiff
+*.jpg
+*.jpeg
+*.png
+*.gif
