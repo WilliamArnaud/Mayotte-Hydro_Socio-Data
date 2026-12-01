@@ -1,1 +1,13 @@
 *.csv
+*.shp
+*.dbf
+*.prj
+*.zip
+*.cpg
+*.shx
+*.pdf
+*.xml
+*.qgz
+*.sbn
+*.sbx
+*.qml
