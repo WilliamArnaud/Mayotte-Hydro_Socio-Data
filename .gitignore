@@ -23,3 +23,8 @@
 *.7z
 *.md5
 *.html
+*.env
+.env
+.env.*
+!.env.example
+*.json
