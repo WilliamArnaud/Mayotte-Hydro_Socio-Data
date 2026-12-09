@@ -29,3 +29,4 @@
 .env.*
 !.env.example
 *.json
+*.gz
