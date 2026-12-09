@@ -15,6 +15,7 @@
 *.qml
 *.tif
 *.tiff
+*.gpkg
 *.jpg
 *.jpeg
 *.png
